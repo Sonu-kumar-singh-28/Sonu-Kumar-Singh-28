@@ -17,11 +17,6 @@
 </p>
 
 
-<!-- GITHUB ACHIEVEMENTS -->
-
-<p align="center">
-  <img src="./github-achievements.svg" alt="GitHub Achievements" width="100%" />
-</p>
 ### 🚀 About Me
 
 * 👨‍💻 Native **Android Developer** focused on **Kotlin**
