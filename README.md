@@ -17,6 +17,9 @@
 </p>
 
 ---
+<p align="center">
+  <img src="github-achievements.svg" alt="GitHub Achievements" />
+</p>
 
 ### 🚀 About Me
 
