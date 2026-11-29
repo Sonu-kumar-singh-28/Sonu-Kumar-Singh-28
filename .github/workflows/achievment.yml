@@ -1,4 +1,3 @@
-
 name: GitHub Achievements
 
 on:
@@ -14,7 +13,7 @@ jobs:
 
     steps:
       - name: Generate Achievements
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Sonu-kumar-singh-28
