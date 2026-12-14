@@ -1,8 +1,9 @@
+
 name: GitHub Activity Graph
 
 on:
   schedule:
-    - cron: "0 0,12 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
