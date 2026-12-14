@@ -142,6 +142,7 @@
 
 <br>
 
+
 <!-- 03 · ACTIVITY GRAPH -->
 
 <p align="center">
@@ -149,8 +150,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sonu-kumar-singh-28/Sonu-kumar-singh-28/activity-output/activity-graph.svg" alt="GitHub Activity Graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/Sonu-kumar-singh-28/Sonu-Kumar-Singh-28/output/activity-graph.svg" alt="GitHub Activity Graph" width="100%" />
 </p>
+
 
 <!-- 04 · CONTRIBUTION SNAKE -->
 
