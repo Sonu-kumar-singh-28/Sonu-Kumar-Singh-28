@@ -86,6 +86,7 @@
 
 ---
 
+<!--
 ## 📈 GitHub Contribution Calendar
 
 <p align="center">
@@ -95,8 +96,7 @@
     width="100%"
   />
 </p>
-
-<br>
+-->
 
 <!-- ═════════════ DEV DASHBOARD · redesigned section starts here ═════════════ -->
 
@@ -158,6 +158,7 @@
 
 <!-- 04 · CONTRIBUTION SNAKE -->
 
+<!--
 <p align="center">
   <img src="https://img.shields.io/badge/04-CONTRIBUTION%20GRID-242C20?style=flat-square&labelColor=657C43" alt="04 Contribution Grid" />
 </p>
@@ -166,9 +167,10 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sonu-kumar-singh-28/Sonu-kumar-singh-28/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sonu-kumar-singh-28/Sonu-kumar-singh-28/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Sonu-kumar-singh-28/Sonu-kumar-singh-28/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%" />
+    <img src="https://raw.githubusercontent.com/Sonu-kumar-singh-28/Sonu-kumar-Singh-28/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%" />
   </picture>
 </p>
+-->
 
 <!-- 05 · METRICS -->
 
