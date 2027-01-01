@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi 👋, I'm Sonu Kumar Singh</h1>
 
-<h3 align="center">Mobile Platform Engineer | Native Android Developer | Flutter Developer | Kotlin | Dart 🚀</h3>
+<h3 align="center"> Mobile Platform Engineer | Native Android Developer | Flutter Developer | Kotlin | Dart 🚀</h3>
 
 <img align="right" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
